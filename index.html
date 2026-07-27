@@ -4,39 +4,47 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ariadna Vera | Desarrolladora Java Full Stack Jr.</title>
-    <!-- Google Fonts para una tipografía elegante -->
+    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <!-- Iconos de FontAwesome -->
+    <!-- FontAwesome para iconos -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Enlace a los estilos CSS -->
+    <!-- Estilos CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <!-- BARRA DE NAVEGACIÓN -->
     <header class="navbar">
-        <div class="logo">Ariadna <span>Vera</span></div>
+        <div class="logo">Ari <span>Vera</span></div>
         <nav class="nav-links">
-            <a href="#inicio">Inicio</a>
+            <a href="#presentacion">Inicio</a>
+            <a href="#inicio">Trayectoria</a>
             <a href="#sobre-mi">Sobre mí</a>
             <a href="#portafolio">Portafolio</a>
             <a href="#cv">CV</a>
-            <a href="#blog">Blog</a>
+            <a href="#contacto">Contacto</a>
         </nav>
         <div class="menu-toggle" id="mobile-menu">
             <i class="fa-solid fa-bars"></i>
         </div>
     </header>
 
-    <!-- SECCIÓN INICIO (HERO) -->
-    <section id="inicio" class="hero">
-        <div class="hero-content">
-            <span class="badge">Desarrolladora Java Full Stack Jr.</span>
-            <h1>Construyendo soluciones tecnológicas con <span>precisión y elegancia</span></h1>
-            <p>Transformando la lógica y la gestión de proyectos en experiencias digitales de alto impacto.</p>
-            <div class="hero-buttons">
-                <a href="#portafolio" class="btn btn-primary">Ver Portafolio</a>
-                <a href="#cv" class="btn btn-secondary">Descargar CV</a>
+    <!-- SECCIÓN DE PRESENTACIÓN CON FOTO -->
+    <section id="presentacion" class="presentation-hero">
+        <div class="presentation-container">
+            <div class="presentation-image-box">
+                <!-- Imagen -->
+                <img src="foto.png" alt="Silueta de Ariadna Vera" class="artistic-silhouette">
+            </div>
+            <div class="presentation-text">
+                <span class="badge">Bienvenidos a mi espacio digital</span>
+                <h1>¡Hola! Soy <span>Ariadna Jazmín Vera Iglesias</span></h1>
+                <p>Desarrolladora Java Full Stack Junior apasionada por fusionar la lógica de la programación, la elegancia del diseño y la gestión eficiente de proyectos.</p>
+                <div class="presentation-socials">
+                    <a href="https://www.linkedin.com/in/perfil-ari-vera/" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://github.com/AriVeraI" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <!-- <a href="mailto:verariadn@gmail.com" title="Correo"><i class="fa-solid fa-envelope"></i></a> -->
+                </div>
             </div>
         </div>
     </section>
@@ -46,14 +54,16 @@
         <h2 class="section-title">Sobre <span>Mí</span></h2>
         <div class="about-container">
             <div class="about-text">
-                <p>¡Hola! Soy Desarrolladora Web Junior con sólida formación en Java Full Stack, con un strong focus en frontend y bases de datos[cite: 2]. Mi trayectoria previa en administración, ventas de alta gama y gestión de proyectos (con metodologías como Scrum, Kanban y OKRs)[cite: 2] me aporta una visión estratégica única: no solo escribo código limpio, sino que aseguro estructura, enfoque a resultados y trabajo colaborativo eficiente.</p>
+                <p>Cuento con sólida formación en Java Full Stack, enfocada fuertemente en frontend y bases de datos. Mi trayectoria previa en administración, ventas de alta gama y gestión de proyectos (con metodologías como Scrum, Kanban y OKRs) me aporta una visión estratégica única: aseguro estructura, enfoque a resultados y trabajo colaborativo eficiente.</p>
                 <div class="skills-grid">
                     <span class="skill-tag">Java</span>
                     <span class="skill-tag">JavaScript</span>
-                    <span class="skill-tag">HTML5 / CSS3</span>
+                    <span class="skill-tag">HTML</span>
+                    <span class="skill-tag">CSS</span>
                     <span class="skill-tag">SQL</span>
-                    <span class="skill-tag">Git & GitHub</span>
-                    <span class="skill-tag">Scrum Master</span>
+                    <span class="skill-tag">Git</span>
+                    <span class="skill-tag">GitHub</span>
+                    <!-- <span class="skill-tag">SCRUM</span> -->
                 </div>
             </div>
         </div>
@@ -64,46 +74,64 @@
         <h2 class="section-title">Proyectos <span>Destacados</span></h2>
         <div class="projects-grid">
             
-            <!-- Proyecto 1: E-commerce -->
+            <!-- Proyecto 1: La Tiendita de la Yuya -->
             <div class="project-card">
+                <div class="project-media">
+                    <video autoplay muted loop playsinline>
+                        <source src="video-tiendita.mp4" type="video/mp4">
+                        Tu navegador no soporta videos HTML5.
+                    </video>
+                </div>
                 <div class="project-header">
                     <i class="fa-solid fa-store"></i>
                     <span class="project-tag">Proyecto Integrador</span>
                 </div>
                 <h3>E-commerce "La Tiendita de la Yuya"</h3>
-                <p>Plataforma web completa y responsiva desarrollada en equipo bajo metodologías ágiles. Implementación de lógica de negocio, manipulación del DOM y control de versiones[cite: 2].</p>
+                <p>Plataforma web completa y responsiva desarrollada en equipo bajo metodologías ágiles. Implementación de lógica de negocio y manipulación del DOM.</p>
                 <div class="project-tech">
-                    <span>HTML/CSS</span><span>JavaScript</span><span>Git</span><span>Figma</span>
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub</span><span>Bootstrap</span>
                 </div>
-                <a href="https://equipotech.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog" target="_blank" class="project-link">Ver Repositorio / Jira <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="https://github.com/AriVeraI/E-commerce_LaTienditadelaYuya.git" target="_blank" class="project-link">Ver Repositorio <i class="fa-solid fa-arrow-right"></i></a>
             </div>
 
-            <!-- Proyecto 2: Landing Page Deportiva -->
+            <!-- Proyecto 2: Hackathon 1 -->
             <div class="project-card">
+                <div class="project-media">
+                    <video autoplay muted loop playsinline>
+                        <source src="video-hackathon.mp4" type="video/mp4">
+                        Tu navegador no soporta videos HTML5.
+                    </video>
+                </div>
                 <div class="project-header">
                     <i class="fa-solid fa-bolt"></i>
-                    <span class="project-tag">Hackathon</span>
+                    <span class="project-tag">Hackathon 1</span>
                 </div>
-                <h3>Landing Page Temática Deportiva</h3>
-                <p>Desarrollo colaborativo en equipo de 9 personas[cite: 1] inspirado en identidad visual de alto rendimiento. Coordinación de ramas en GitHub y resolución de conflictos de integración.</p>
+                <h3>Landing Page "VEXA"</h3>
+                <p>Desarrollo colaborativo en equipo inspirados en identidad visual de alto rendimiento, gestionando ramas y control de versiones en GitHub.</p>
                 <div class="project-tech">
-                    <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>IA Design</span>
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub</span><span>Bootstrap</span>
                 </div>
-                <a href="https://github.com/AriVeral" target="_blank" class="project-link">Ver en GitHub <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="https://github.com/AriVeraI/Hackathon-1-GJFS.git" target="_blank" class="project-link">Ver en GitHub <i class="fa-solid fa-arrow-right"></i></a>
             </div>
 
             <!-- Proyecto 3: Consumo de APIs -->
             <div class="project-card">
+                <div class="project-media">
+                    <video autoplay muted loop playsinline>
+                        <source src="video-apis.mp4" type="video/mp4">
+                        Tu navegador no soporta videos HTML5.
+                    </video>
+                </div>
                 <div class="project-header">
                     <i class="fa-solid fa-network-wired"></i>
                     <span class="project-tag">Práctica Técnica</span>
                 </div>
                 <h3>Consumo de APIs y Asincronía</h3>
-                <p>Implementación de peticiones asíncronas para la carga dinâmica de datos, conexión con servidores locales y despliegue de estructuras limpias en frontend.</p>
+                <p>Implementación de peticiones asíncronas para la carga dinámica de datos, conexión con servidores locales y despliegue de estructuras limpias.</p>
                 <div class="project-tech">
                     <span>JavaScript (Fetch)</span><span>VS Code</span><span>API REST</span>
                 </div>
-                <a href="https://github.com/AriVeral" target="_blank" class="project-link">Ver en GitHub <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="https://github.com/AriVeraI" target="_blank" class="project-link">Ver en GitHub <i class="fa-solid fa-arrow-right"></i></a>
             </div>
 
         </div>
@@ -113,40 +141,58 @@
     <section id="cv" class="section">
         <h2 class="section-title">Currículum <span>Vítae</span></h2>
         <div class="cv-container">
-            <p>Puedes visualizar un resumen de mi experiencia o descargar mi CV completo en formato PDF para conocer más detalles sobre mi formación en la UNAM, Generation[cite: 2] y trayectoria profesional.</p>
+            <p>Descarga mi CV completo en formato PDF para conocer más detalles sobre mi formación técnica y mi experiencia profesional.</p>
             <div class="cv-buttons">
-                <!-- Asegúrate de poner el nombre exacto de tu archivo PDF o subirlo -->
                 <a href="Ariadna Jazmín Vera Iglesias.pdf" download class="btn btn-primary"><i class="fa-solid fa-download"></i> Descargar CV en PDF</a>
             </div>
         </div>
     </section>
 
-    <!-- SECCIÓN BLOG -->
-    <section id="blog" class="section bg-alt">
-        <h2 class="section-title">Mi <span>Blog</span></h2>
-        <div class="blog-grid">
-            <div class="blog-card">
-                <span class="blog-date">Julio 2026</span>
-                <h3>De la Gestión de Proyectos al Desarrollo Java</h3>
-                <p>Reflexiones sobre cómo la experiencia previa como Scrum Master y la administración de KPIs potencian el perfil de una desarrolladora junior de software.</p>
-                <a href="#" class="read-more">Próximamente <i class="fa-solid fa-pen"></i></a>
-            </div>
-            <div class="blog-card">
-                <span class="blog-date">Junio 2026</span>
-                <h3>Lecciones aprendidas en mi primer Hackathon</h3>
-                <p>Consejos clave sobre control de versiones en equipo, manejo de ramas en Git y cómo superar conflictos de código sin morir en el intento.</p>
-                <a href="#" class="read-more">Próximamente <i class="fa-solid fa-pen"></i></a>
+    <!-- SECCIÓN FORMULARIO DE CONTACTO (FORMSPREE) -->
+    <section id="contacto" class="section bg-alt">
+        <h2 class="section-title">Ponte en <span>Contacto</span></h2>
+        <div class="contact-container">
+            <p class="contact-subtitle">¿Tienes una propuesta, proyecto o deseas colaborar conmigo? Escríbeme directamente.</p>
+            
+            <!-- ENDPOINT DE FORMSPREE -->
+            <form action="https://formspree.io/f/mbdnqdpj" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Nombre</label>
+                    <input type="text" id="name" name="name" required placeholder="Tu nombre">
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email" id="email" name="email" required placeholder="tucorreo@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Escribe tu mensaje aquí..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-submit">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- SECCIÓN TRAYECTORIA -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <span class="badge">Desarrolladora Java Full Stack (Jr)</span>
+            <h2>Construyendo soluciones tecnológicas con <span>precisión y funcionalidad</span></h2>
+            <p>Transformando la lógica y la gestión de proyectos en experiencias digitales de alto impacto.</p>
+            <div class="hero-buttons">
+                <a href="#portafolio" class="btn btn-primary">Ver Portafolio</a>
+                <a href="#cv" class="btn btn-secondary">Descargar CV</a>
             </div>
         </div>
     </section>
 
     <!-- PIE DE PÁGINA -->
-    <footer>
-        <p>© 2026 Ariadna Vera. Diseñado con elegancia y pasión por la programación.</p>
+    <footer class="footer-solid">
+        <p>© 2026 Ariadna Vera. Diseñado con funcionalidad y pasión por la programación.</p>
         <div class="social-icons">
-            <a href="https://linkedin.com/in/ariadna-vera" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
-            <a href="https://github.com/AriVeral" target="_blank"><i class="fa-brands fa-github"></i></a>
-            <a href="mailto:verariadn@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://www.linkedin.com/in/perfil-ari-vera/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://github.com/AriVeraI" target="_blank"><i class="fa-brands fa-github"></i></a>
+            <!-- <a href="mailto:verariadn@gmail.com"><i class="fa-solid fa-envelope"></i></a> -->
         </div>
     </footer>
 
