@@ -22,5 +22,5 @@ Este repositorio contiene el código fuente de mi portafolio web personal, dise�
 ---
 
 ### 📫 ¿Cómo contactarme?
-* **Sitio Web / Demo en vivo:** [tupagina.com](https://tu-enlace.com)
+* **Portafolio:** [AriVera](https://ariverai.github.io/PorfafolioProfesional/)
 * **LinkedIn:** [Ariadna Vera](https://www.linkedin.com/in/perfil-ari-vera/)
